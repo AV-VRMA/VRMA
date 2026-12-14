@@ -1,0 +1,6 @@
+{
+  "name": "AeroLog",
+  "description": "Minimal flight boarding pass PDF417 scanner, IATA BCBP decoder, and synced flight logbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
